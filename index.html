@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>¿Cómo me siento hoy?</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="theme-neutral">
+  <main class="container">
+    <h1>¿Cómo me siento hoy?</h1>
+
+    <div class="status" role="status" aria-live="polite">
+      <span>Estado:</span>
+      <strong id="currentLabel">Neutro</strong>
+    </div>
+
+    <!-- Botón creativo 3 estados -->
+    <button id="moodButton" class="mood-btn" aria-label="Cambiar estado" data-mode="neutral">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="opt opt-male"    data-mode="male"    title="Hombre"></span>
+      <span class="opt opt-neutral" data-mode="neutral" title="Neutro"></span>
+      <span class="opt opt-female"  data-mode="female"  title="Mujer"></span>
+    </button>
+
+    <div class="quick-actions">
+      <button class="pill" data-set="male">Hombre</button>
+      <button class="pill" data-set="neutral">Neutro</button>
+      <button class="pill" data-set="female">Mujer</button>
+    </div>
+
+    <p class="hint">Toca el botón central o usa los accesos rápidos. Se guarda y sincroniza en tiempo real 💫</p>
+
+    <footer>Hecho con cariño y respeto 💜</footer>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
